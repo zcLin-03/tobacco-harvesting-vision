@@ -32,5 +32,5 @@ The [Python example](localize.py) reimplements the geometry and direction logic 
 
 These synthetic checks cover geometry, bounds and missing depth. A single center pixel can fall on the background. For deployment, I would compare a median inside the stem mask with the current point sample, check RGB and depth timestamps, and validate calibration against measured targets. The signs describe camera offsets only. They are not actuator commands or a complete harvesting controller.
 
-[All engineering projects](https://github.com/2339608419/robotics-portfolio)
+[All engineering projects](https://github.com/zcLin-03/robotics-portfolio)
 
